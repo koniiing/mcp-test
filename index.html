@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gohabit - 습관 형성 플랫폼</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>gohabit</h1>
+            </div>
+            <nav class="main-nav">
+                <a href="#" class="nav-item active">홈</a>
+                <a href="#" class="nav-item">습관 만들기</a>
+                <a href="#" class="nav-item">통계</a>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn btn-login">로그인하기</button>
+                <button class="btn btn-signup">회원가입</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="habits-section">
+            <div class="section-header">
+                <h2>나의 습관 목록</h2>
+                <button class="btn-add-habit">+ 새 습관 추가</button>
+            </div>
+            
+            <div class="habits-grid">
+                <!-- 습관 카드 1 - 운동 -->
+                <div class="habit-card">
+                    <div class="habit-icon">🏃</div>
+                    <h3 class="habit-title">매일 운동하기</h3>
+                    <p class="habit-desc">하루 30분 이상 운동하기</p>
+                    <div class="habit-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 75%"></div>
+                        </div>
+                        <span class="progress-text">15일 연속</span>
+                    </div>
+                    <div class="habit-stats">
+                        <div class="stat-item">
+                            <span class="stat-value">75%</span>
+                            <span class="stat-label">달성률</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">20일</span>
+                            <span class="stat-label">총 일수</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 습관 카드 2 - 독서 -->
+                <div class="habit-card">
+                    <div class="habit-icon">📚</div>
+                    <h3 class="habit-title">독서하기</h3>
+                    <p class="habit-desc">하루 1시간 독서하기</p>
+                    <div class="habit-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 60%"></div>
+                        </div>
+                        <span class="progress-text">12일 연속</span>
+                    </div>
+                    <div class="habit-stats">
+                        <div class="stat-item">
+                            <span class="stat-value">60%</span>
+                            <span class="stat-label">달성률</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">20일</span>
+                            <span class="stat-label">총 일수</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 습관 카드 3 - 물 마시기 -->
+                <div class="habit-card">
+                    <div class="habit-icon">💧</div>
+                    <h3 class="habit-title">물 마시기</h3>
+                    <p class="habit-desc">하루 물 2L 마시기</p>
+                    <div class="habit-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 90%"></div>
+                        </div>
+                        <span class="progress-text">18일 연속</span>
+                    </div>
+                    <div class="habit-stats">
+                        <div class="stat-item">
+                            <span class="stat-value">90%</span>
+                            <span class="stat-label">달성률</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">20일</span>
+                            <span class="stat-label">총 일수</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 습관 카드 4 - 명상 -->
+                <div class="habit-card">
+                    <div class="habit-icon">🧘</div>
+                    <h3 class="habit-title">명상하기</h3>
+                    <p class="habit-desc">하루 10분 명상하기</p>
+                    <div class="habit-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 50%"></div>
+                        </div>
+                        <span class="progress-text">10일 연속</span>
+                    </div>
+                    <div class="habit-stats">
+                        <div class="stat-item">
+                            <span class="stat-value">50%</span>
+                            <span class="stat-label">달성률</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">20일</span>
+                            <span class="stat-label">총 일수</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 습관 카드 5 - 일기 -->
+                <div class="habit-card">
+                    <div class="habit-icon">✍️</div>
+                    <h3 class="habit-title">일기 쓰기</h3>
+                    <p class="habit-desc">하루 일기 한 편 쓰기</p>
+                    <div class="habit-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 65%"></div>
+                        </div>
+                        <span class="progress-text">13일 연속</span>
+                    </div>
+                    <div class="habit-stats">
+                        <div class="stat-item">
+                            <span class="stat-value">65%</span>
+                            <span class="stat-label">달성률</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">20일</span>
+                            <span class="stat-label">총 일수</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 습관 카드 6 - 일찍 자기 -->
+                <div class="habit-card">
+                    <div class="habit-icon">🌙</div>
+                    <h3 class="habit-title">일찍 자기</h3>
+                    <p class="habit-desc">밤 11시 전에 자기</p>
+                    <div class="habit-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 40%"></div>
+                        </div>
+                        <span class="progress-text">8일 연속</span>
+                    </div>
+                    <div class="habit-stats">
+                        <div class="stat-item">
+                            <span class="stat-value">40%</span>
+                            <span class="stat-label">달성률</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">20일</span>
+                            <span class="stat-label">총 일수</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>gohabit</h4>
+                    <p>당신의 습관을 만들어가는 플랫폼</p>
+                </div>
+                <div class="footer-section">
+                    <h4>서비스</h4>
+                    <ul>
+                        <li><a href="#">습관 만들기</a></li>
+                        <li><a href="#">통계 보기</a></li>
+                        <li><a href="#">커뮤니티</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>고객지원</h4>
+                    <ul>
+                        <li><a href="#">자주 묻는 질문</a></li>
+                        <li><a href="#">문의하기</a></li>
+                        <li><a href="#">이용약관</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>연락처</h4>
+                    <p>이메일: support@gohabit.com</p>
+                    <p>전화: 1588-0000</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 gohabit. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
